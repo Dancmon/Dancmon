@@ -5,7 +5,7 @@
 - 🔭 Atualmente em **Supervisor de Torre de Controle e BI** na JCE Transportes
 - 🌱 Atuo também como evangelista de **cultura data driven**, aproximando áreas operacionais dos dados
 - 💬 Posso ajudar com **Power BI, DAX, Power Query, SQL, Python e automação de processos (Power Automate)**
-- 📊 Portfólio completo: **https://dancmon.github.io/portfolio/** *(ative o GitHub Pages no repositório `portfolio` se ainda não tiver feito)*
+- 📊 Portfólio completo: **https://dancmon.github.io/portfolio/**
 - 📫 Contato: **danielcardozom2004@gmail.com** · [LinkedIn](https://www.linkedin.com/in/daniel-cardozo-monteiro)
 
 ---
